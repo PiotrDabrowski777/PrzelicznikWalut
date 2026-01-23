@@ -1,3 +1,4 @@
+
 # Przelicznik Walut
 
 Projekt przedstawia aplikację służącą do przeliczania walut na podstawie aktualnych kursów pobieranych z zewnętrznego API.
@@ -22,16 +23,15 @@ Celem projektu jest zaprojektowanie aplikacji umożliwiającej przeliczeanie kwo
 4. Aplikacja obsługuje błędy połączenia z API.
 5. Aplikacja prezentuje użytkownikowi wynik przeliczenia.
 
-
 ## Stos Technologiczny
 
-* **Język programowania:** JavaScript 
-* **Środowisko:** Visual Studio Code
-* **Inne:** Git, GitHub, Trello
+- **Język programowania:** JavaScript
+- **Środowisko:** Visual Studio Code
+- **Inne:** Git, GitHub, Trello
 
 ## Autor
 
-* Piotr Dąbrowski
-* https://github.com/PiotrDabrowski777
+- Piotr Dąbrowski
+- https://github.com/PiotrDabrowski777
 
 

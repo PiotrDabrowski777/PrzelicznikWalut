@@ -1,3 +1,4 @@
+
 # Integracja API kursów walut
 
 Projekt zakłada wykorzystanie publicznego API Narodowego Banku Polskiego
