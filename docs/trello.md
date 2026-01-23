@@ -31,5 +31,6 @@ przepisane jako zadania na tablicy.
 
 ### Zrobione
 
-- Inicjalizacja repozytorium i środowiska pracy
+- Zrobienie repo
 - Przygotowanie struktury projektu
+- Konifguracja CI/CD

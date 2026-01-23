@@ -28,6 +28,10 @@ Celem projektu jest zaprojektowanie aplikacji umożliwiającej przeliczeanie kwo
 - **Środowisko:** Visual Studio Code
 - **Inne:** Git, GitHub, Trello
 
+## Zarządzanie projektem (Trello)
+
+-[Trello](https://trello.com/b/XXXXX/przelicznik-walut-projekt-zaliczeniowy)
+
 ## Autor
 
 - Piotr Dąbrowski
