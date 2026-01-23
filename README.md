@@ -30,7 +30,7 @@ Celem projektu jest zaprojektowanie aplikacji umożliwiającej przeliczeanie kwo
 
 ## Zarządzanie projektem (Trello)
 
--[Trello](https://trello.com/b/XXXXX/przelicznik-walut-projekt-zaliczeniowy)
+-[Trello](https://trello.com/b/HfKxHa8r/przelicznikwalut)
 
 ## Autor
 
