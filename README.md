@@ -3,6 +3,7 @@
 Projekt przedstawia aplikację służącą do przeliczania walut na podstawie aktualnych kursów pobieranych z zewnętrznego API.
 
 ## Cel projektu
+
 Celem projektu jest zaprojektowanie aplikacji umożliwiającej przeliczeanie kwot pomiędzy różnymi walutami w czasie rzeczywistym.
 
 ## Główne Funkcjonalności (MVP)
@@ -23,11 +24,13 @@ Celem projektu jest zaprojektowanie aplikacji umożliwiającej przeliczeanie kwo
 
 
 ## Stos Technologiczny
+
 * **Język programowania:** JavaScript 
 * **Środowisko:** Visual Studio Code
 * **Inne:** Git, GitHub, Trello
 
 ## Autor
+
 * Piotr Dąbrowski
 * https://github.com/PiotrDabrowski777
 
