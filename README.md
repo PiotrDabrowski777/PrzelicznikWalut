@@ -8,13 +8,13 @@ Celem projektu jest zaprojektowanie aplikacji umożliwiającej przeliczeanie kwo
 ## Główne Funkcjonalności (MVP)
 
 - [ ] Wybór waluty źródłowej i docelowej
-- [ ] Przeliczanie kwot pomiędzy walutami
+- [x] Przeliczanie kwot pomiędzy walutami
 - [ ] Pobieranie aktualnych kursów walut
 - [ ] Obsługa błędów połączenia
 - [x] Inicjalizacja repozytorium i środowiska pracy
 
 ## 3. Stos Technologiczny
-* **Język programowania:** JavaScript (planowany)
+* **Język programowania:** JavaScript 
 * **Środowisko:** Visual Studio Code
 * **Inne:** Git, GitHub, Trello
 
