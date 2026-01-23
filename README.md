@@ -13,12 +13,21 @@ Celem projektu jest zaprojektowanie aplikacji umożliwiającej przeliczeanie kwo
 - [ ] Obsługa błędów połączenia
 - [x] Inicjalizacja repozytorium i środowiska pracy
 
-## 3. Stos Technologiczny
+## Wymagania funkcjonalne
+
+1. Aplikacja umożliwia wybór waluty źródłowej oraz docelowej.
+2. Aplikacja pozwala na przeliczanie kwot pomiędzy walutami.
+3. Aplikacja pobiera aktualne kursy walut z zewnętrznego API.
+4. Aplikacja obsługuje błędy połączenia z API.
+5. Aplikacja prezentuje użytkownikowi wynik przeliczenia.
+
+
+## Stos Technologiczny
 * **Język programowania:** JavaScript 
 * **Środowisko:** Visual Studio Code
 * **Inne:** Git, GitHub, Trello
 
-## 4. Autor
+## Autor
 * Piotr Dąbrowski
 * https://github.com/PiotrDabrowski777
 
