@@ -1,4 +1,3 @@
-
 # Przelicznik Walut
 
 Projekt przedstawia aplikację służącą do przeliczania walut na podstawie aktualnych kursów pobieranych z zewnętrznego API.
@@ -32,6 +31,4 @@ Celem projektu jest zaprojektowanie aplikacji umożliwiającej przeliczeanie kwo
 ## Autor
 
 - Piotr Dąbrowski
-- https://github.com/PiotrDabrowski777
-
-
+- [GitHub](https://github.com/PiotrDabrowski777)

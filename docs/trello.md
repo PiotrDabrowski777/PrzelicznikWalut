@@ -1,4 +1,3 @@
-
 # Zarządzanie projektem – Trello
 
 Projekt jest zarządzany przy użyciu tablicy Kanban (Trello).
