@@ -1,3 +1,5 @@
+# Zakres Projektu
+
 ## Grupa docelowa
 
 Aplikacja skierowana jest do osób, które:

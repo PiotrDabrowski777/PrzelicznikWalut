@@ -6,7 +6,7 @@ przepisane jako zadania na tablicy.
 
 ## Kolumny tablicy
 
-- Zaległe 
+- Zaległe
 - Do Zrobienia
 - W Trakcie
 - Zrobione
